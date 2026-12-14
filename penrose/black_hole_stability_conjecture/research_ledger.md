@@ -1,13 +1,28 @@
 # Research Ledger
 
+## 2026-12-14 · Exterior theorem and earlier certificate program
+
+The [revised paper](black_hole_stability_conjecture.pdf) separates the exterior
+theorem from two false assertions in the [archived draft](historical/black_hole_stability_conjecture.tex).
+Theorems 4.1 and 5.1 give different admissible data classes and use
+[Szeftel](https://arxiv.org/abs/2609.40068v2) and
+[Hintz](https://arxiv.org/abs/2606.28253v2), respectively. In particular,
+global geodesic completeness fails even on the exact background. The
+unweighted whole-slice estimate fails for small scalar-flat data.
+The earlier single weighted norm does not justify the Cauchy expansion.
+
+The entries below document the separate Carter certificate program.
+They describe its own proof obligations and past checks. None of the
+certificate statuses were promoted on the strength of the external results.
+
 ## Goal
 Develop a certificate-driven roadmap toward fixed-subextremal exterior Kerr
 stability, while keeping the global theorem conditional until every analytic
 and machine-checkable input is actually proved.
 
-## Current Proof Status
-- Main claim: Reduction / Gap. Full nonlinear fixed-subextremal Kerr stability
-  is not proved in this repository.
+## Status of the certificate argument
+- The proposed finite certificate route does not prove full nonlinear
+  fixed-subextremal Kerr stability.
 - Strongest theorem currently established: the abstract Carter finite-assembly,
   finite-margin Wick, and master-certificate reductions are proved; in addition,
   one real spin-half Carter radial chart now carries an exact chart-local
