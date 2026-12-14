@@ -1,5 +1,29 @@
 # Research Ledger
 
+## 2026-12-14 · Direct tests of the initial norms and of the trapped set
+
+The revised paper gives two independent checks of the setup in the archived
+manuscript. Theorem 3.2 constructs vacuum shells for which the original norm
+tends to zero and the initial ADM energy diverges. Its endpoint estimate
+uses the Hamiltonian constraint and unweighted square integrability of the
+second fundamental form. Theorem 4.1 keeps the time normalization in the
+Bondi mass loss law. Corollary 9.2 estimates the late horizon area deficit.
+
+Section 11 computes the physical Kerr null Hamiltonian. Theorem 11.2 gives
+the sharp lower bound $(1-\sqrt{3}/2)\sqrt{1-a^2/M^2}$ for the ratio
+$(E-\Omega_H L)/E$ on the two-sided trapped set. There is no periodic
+orbit in its intersection with $E(E-\Omega_H L)\le0$. Corollary 11.3
+quantizes a positive commutator on compact patches with a specified cutoff.
+Theorem 11.4 proves a quantitative estimate on long null trajectories of
+time-dependent metrics close to Kerr in $C^1$ on a fixed exterior annulus.
+
+Claims about a nonempty trapped superradiant torus in the historical entries
+below must be distinguished from the physical characteristic set. No finite
+torus weight, sample grid or rational margin supplies a global wave estimate
+without an identification with the actual operator and a proof of the
+remaining estimates. Section 10.2 also gives a counterexample to the earlier
+abstract resolvent implication. The certificate files are unchanged.
+
 ## 2026-12-14 · Exterior theorem and earlier certificate program
 
 The [revised paper](black_hole_stability_conjecture.pdf) separates the exterior
